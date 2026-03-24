@@ -1,0 +1,209 @@
+/* Base */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #4e6088;
+    color: #e5e7eb;
+}
+
+/* ESTILOS TASCA2 */
+/* Título */
+h1 {
+    text-align: center;
+    padding: 20px 0;
+    font-size: 28px;
+    color: #CCDB42;
+}
+
+/* Tarjetas */
+.profile {
+    background: #111827;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 16px auto;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.profile:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Nombre */
+.profile h2 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #f9fafb;
+}
+
+/* Imagen */
+.avatar {
+    display: block;
+    border-radius: 50%;
+    margin-bottom: 12px;
+    filter: grayscale(100%) contrast(1.1);
+}
+
+/* Lista */
+.profile ul {
+    padding-left: 18px;
+    margin: 0;
+}
+
+.profile li {
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Labels */
+.profile b {
+    color: #CCDB42;
+}
+
+/* ESTILOS TASCA 3 */
+/* Contenedor general de las nuevas cards */
+.card {
+    background: #111827;
+    border-radius: 16px;
+    padding: 16px;
+    margin: 16px auto;
+    max-width: 500px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Contenido interno */
+.card-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Títulos dentro de card */
+.card-content h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+    color: #CCDB42;
+}
+
+/* Párrafo */
+.card-content p {
+    font-size: 14px;
+    color: #d1d5db;
+    line-height: 1.5;
+}
+
+/* Ajuste avatar en este contexto */
+.card-content .avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    margin-top: 8px;
+    filter: grayscale(100%) contrast(1.1);
+}
+
+/* ESTILOS TASCA 4 */
+/* Sección lista */
+section {
+    max-width: 500px;
+    margin: 20px auto;
+    background: #111827;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* Título */
+section h1 {
+    font-size: 22px;
+    margin-bottom: 16px;
+    color: #CCDB42;
+    text-align: center;
+}
+
+/* Lista */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Items */
+.item {
+    background: #1f2937;
+    margin-bottom: 10px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-size: 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.item:hover {
+    background: #374151;
+    transform: translateX(4px);
+}
+
+/* ESTILOS TAREA 6 */
+/* Panel contenedor */
+.panel {
+    max-width: 400px;
+    margin: 16px auto;
+    padding: 16px;
+    background: #111827;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+    text-align: center;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.panel:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+}
+
+/* Botón */
+.panel button {
+    background: #CCDB42;
+    border: none;
+    border-radius: 8px;
+    padding: 6px 12px;
+    margin-bottom: 12px;
+    cursor: pointer;
+    font-weight: 600;
+    color: #1f2937;
+    transition: background 0.2s ease, transform 0.1s ease;
+}
+
+.panel button:hover {
+    background: #b6c933;
+    transform: scale(1.05);
+}
+
+/* Nombre */
+.panel h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #f9fafb;
+}
+
+/* Avatar (reutiliza clase existente pero ajusta aquí) */
+.panel .avatar {
+    border-radius: 50%;
+    margin-top: 8px;
+    width: 80px;
+    height: 80px;
+    object-fit: cover;
+    filter: grayscale(100%) contrast(1.1);
+    border: 2px solid #CCDB42;
+}
